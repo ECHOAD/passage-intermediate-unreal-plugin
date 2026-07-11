@@ -1,0 +1,21 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "Passage Interaction",
+  "Description": "Runtime interaction primitives for Passage Worlds.",
+  "Category": "Gameplay",
+  "CreatedBy": "OpenAI",
+  "CanContainContent": false,
+  "IsBetaVersion": false,
+  "IsExperimentalVersion": false,
+  "EnabledByDefault": true,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "PassageInteraction",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

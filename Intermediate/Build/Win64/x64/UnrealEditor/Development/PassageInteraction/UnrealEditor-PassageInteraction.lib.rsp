@@ -1,0 +1,12 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-PassageInteraction.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"E:\PASSAGE WORLDS\Intermediate\Build\Win64\x64\Defi_DojoEditor\Development\Engine\SharedPCH.Engine.Cpp20.InclOrderUnreal5_0.h.obj"
+"E:\PASSAGE WORLDS\Plugins\PassageInteraction\Intermediate\Build\Win64\x64\UnrealEditor\Development\PassageInteraction\Module.PassageInteraction.cpp.obj"
+"E:\PASSAGE WORLDS\Plugins\PassageInteraction\Intermediate\Build\Win64\x64\UnrealEditor\Development\PassageInteraction\Default.rc2.res"
+/OUT:"E:\PASSAGE WORLDS\Plugins\PassageInteraction\Intermediate\Build\Win64\x64\UnrealEditor\Development\PassageInteraction\UnrealEditor-PassageInteraction.lib"

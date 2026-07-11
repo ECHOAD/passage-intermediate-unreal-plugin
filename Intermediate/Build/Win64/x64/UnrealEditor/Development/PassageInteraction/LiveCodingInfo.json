@@ -1,0 +1,14 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.PassageInteraction.cpp.obj": [
+			"PassageInteractableComponent.gen.cpp.obj",
+			"PassageInteraction.init.gen.cpp.obj",
+			"PassageInteractionSubsystem.gen.cpp.obj",
+			"PassageInteractionTypes.gen.cpp.obj",
+			"PassageInteractableComponent.cpp.obj",
+			"PassageInteraction.cpp.obj",
+			"PassageInteractionSubsystem.cpp.obj"
+		]
+	}
+}

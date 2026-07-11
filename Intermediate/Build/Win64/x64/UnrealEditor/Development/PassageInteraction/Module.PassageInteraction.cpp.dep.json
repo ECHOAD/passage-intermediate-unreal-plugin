@@ -1,0 +1,27 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\passage worlds\\plugins\\passageinteraction\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\passageinteraction\\module.passageinteraction.cpp",
+        "ProvidedModule": "",
+        "PCH": "e:\\passage worlds\\intermediate\\build\\win64\\x64\\defi_dojoeditor\\development\\engine\\sharedpch.engine.cpp20.inclorderunreal5_0.h.pch",
+        "Includes": [
+            "e:\\passage worlds\\plugins\\passageinteraction\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\passageinteraction\\definitions.passageinteraction.h",
+            "e:\\passage worlds\\plugins\\passageinteraction\\intermediate\\build\\win64\\unrealeditor\\inc\\passageinteraction\\uht\\passageinteractablecomponent.gen.cpp",
+            "e:\\passage worlds\\plugins\\passageinteraction\\source\\passageinteraction\\public\\passageinteractablecomponent.h",
+            "e:\\passage worlds\\plugins\\passageinteraction\\source\\passageinteraction\\public\\passageinteractiontypes.h",
+            "e:\\passage worlds\\plugins\\passageinteraction\\intermediate\\build\\win64\\unrealeditor\\inc\\passageinteraction\\uht\\passageinteractiontypes.generated.h",
+            "e:\\passage worlds\\plugins\\passageinteraction\\intermediate\\build\\win64\\unrealeditor\\inc\\passageinteraction\\uht\\passageinteractablecomponent.generated.h",
+            "e:\\passage worlds\\plugins\\passageinteraction\\intermediate\\build\\win64\\unrealeditor\\inc\\passageinteraction\\uht\\passageinteraction.init.gen.cpp",
+            "e:\\passage worlds\\plugins\\passageinteraction\\intermediate\\build\\win64\\unrealeditor\\inc\\passageinteraction\\uht\\passageinteractionsubsystem.gen.cpp",
+            "e:\\passage worlds\\plugins\\passageinteraction\\source\\passageinteraction\\public\\passageinteractionsubsystem.h",
+            "e:\\passage worlds\\plugins\\passageinteraction\\intermediate\\build\\win64\\unrealeditor\\inc\\passageinteraction\\uht\\passageinteractionsubsystem.generated.h",
+            "e:\\passage worlds\\plugins\\passageinteraction\\intermediate\\build\\win64\\unrealeditor\\inc\\passageinteraction\\uht\\passageinteractiontypes.gen.cpp",
+            "e:\\passage worlds\\plugins\\passageinteraction\\source\\passageinteraction\\private\\passageinteractablecomponent.cpp",
+            "e:\\passage worlds\\plugins\\passageinteraction\\source\\passageinteraction\\private\\passageinteraction.cpp",
+            "e:\\passage worlds\\plugins\\passageinteraction\\source\\passageinteraction\\public\\passageinteraction.h",
+            "e:\\passage worlds\\plugins\\passageinteraction\\source\\passageinteraction\\private\\passageinteractionsubsystem.cpp"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
